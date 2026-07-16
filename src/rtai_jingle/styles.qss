@@ -1,0 +1,51 @@
+QWidget {
+    background: #111318;
+    color: #e8ebef;
+    font-family: "Segoe UI";
+    font-size: 10pt;
+}
+QMainWindow, QMenuBar, QMenu { background: #0c0e12; }
+QMenuBar::item:selected, QMenu::item:selected { background: #ed1c24; color: white; }
+#headline { font-size: 19pt; font-weight: 700; color: white; }
+#subtitle, #caption { color: #9ca5b3; }
+#brandCard { background: #f7f7f8; border-radius: 8px; }
+#sectionTitle { color: #ed1c24; font-size: 11pt; font-weight: 700; letter-spacing: 1px; }
+#dialogTitle { font-size: 16pt; font-weight: 700; color: white; }
+#panel {
+    background: #181b21;
+    border: 1px solid #292e37;
+    border-radius: 10px;
+}
+QLineEdit, QPlainTextEdit, QComboBox, QDoubleSpinBox, QSpinBox {
+    background: #0e1015;
+    border: 1px solid #343a45;
+    border-radius: 5px;
+    padding: 7px;
+    selection-background-color: #ed1c24;
+}
+QLineEdit:focus, QPlainTextEdit:focus, QComboBox:focus, QDoubleSpinBox:focus, QSpinBox:focus {
+    border: 1px solid #ed1c24;
+}
+QComboBox::drop-down { border: 0; width: 24px; }
+QPushButton {
+    background: #282d36;
+    border: 1px solid #3a414d;
+    border-radius: 5px;
+    padding: 7px 13px;
+}
+QPushButton:hover { background: #343a45; }
+QPushButton:pressed { background: #20242b; }
+QPushButton:disabled { color: #666e79; background: #1c1f25; }
+#primaryButton { background: #ed1c24; border-color: #ff3b42; color: white; font-weight: 700; }
+#primaryButton:hover { background: #ff3038; }
+QGroupBox { border: 1px solid #303640; border-radius: 7px; margin-top: 10px; padding-top: 8px; }
+QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 0 5px; color: #b9c0ca; }
+QSlider::groove:horizontal { background: #303640; height: 4px; border-radius: 2px; }
+QSlider::sub-page:horizontal { background: #ed1c24; }
+QSlider::handle:horizontal { background: white; border: 2px solid #ed1c24; width: 14px; margin: -6px 0; border-radius: 8px; }
+QProgressBar { background: #20242b; border: 0; border-radius: 4px; height: 8px; }
+QProgressBar::chunk { background: #ed1c24; border-radius: 4px; }
+#statusPill { background: #332126; color: #ff868b; border-radius: 9px; padding: 4px 9px; }
+#statusPill[ready="true"] { background: #17352a; color: #68dbac; }
+QScrollBar:vertical { background: #15181e; width: 10px; }
+QScrollBar::handle:vertical { background: #3a414d; border-radius: 5px; min-height: 25px; }

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "classical-egmont",
+      "title": "Egmont Overture",
+      "genre": "Classical",
+      "file": "classical-egmont.mp3",
+      "creator": "Kevin MacLeod",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200069",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Music by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0.",
+      "modification": "30-second excerpt beginning at 00:00:10; loudness-normalized and encoded at 192 kbps."
+    },
+    {
+      "id": "jazz-george-street",
+      "title": "George Street Shuffle",
+      "genre": "Jazz",
+      "file": "jazz-george-street.mp3",
+      "creator": "Kevin MacLeod",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300035",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Music by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0.",
+      "modification": "30-second excerpt beginning at 00:00:10; loudness-normalized and encoded at 192 kbps."
+    },
+    {
+      "id": "pop-happy-alley",
+      "title": "Happy Alley",
+      "genre": "Pop",
+      "file": "pop-happy-alley.mp3",
+      "creator": "Kevin MacLeod",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100482",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Music by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0.",
+      "modification": "30-second excerpt beginning at 00:00:10; loudness-normalized and encoded at 192 kbps."
+    },
+    {
+      "id": "rock-big-rock",
+      "title": "Big Rock",
+      "genre": "Rock",
+      "file": "rock-big-rock.mp3",
+      "creator": "Kevin MacLeod",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100305",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Music by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0.",
+      "modification": "30-second excerpt beginning at 00:00:10; loudness-normalized and encoded at 192 kbps."
+    }
+  ]
+}
+
