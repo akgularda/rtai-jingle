@@ -120,6 +120,7 @@ deception, harassment, or unlawful content. See [Privacy](docs/PRIVACY.md) and
 - [Build and packaging guide](docs/BUILDING.md)
 - [Contributing](CONTRIBUTING.md)
 - [Third-party notices](THIRD_PARTY_NOTICES.md)
+- [Changelog](CHANGELOG.md)
 
 ## Run from source
 
