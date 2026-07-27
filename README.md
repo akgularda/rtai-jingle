@@ -5,8 +5,14 @@
 <h1 align="center">RTAI Jingle</h1>
 
 <p align="center">
-  A private, general-purpose Windows studio for turning any lawful script into a
-  polished QwenTTS narration mixed automatically over music.
+  A privacy-first Windows studio for turning any lawful script into polished
+  QwenTTS narration mixed automatically over music.
+</p>
+
+<p align="center">
+  <strong>Project owners:</strong>
+  <a href="https://github.com/akgularda">akgularda</a> and
+  <a href="https://github.com/radiotedu">RadioTEDU</a>
 </p>
 
 <p align="center">
@@ -146,6 +152,10 @@ real FFmpeg integration tests. See [BUILDING.md](docs/BUILDING.md) for the exact
 test and release commands.
 
 ## Credits
+
+<p align="center">
+  <img src="assets/branding/radiotedu.png" width="150" alt="RadioTEDU logo">
+</p>
 
 RTAI Jingle is an RTAI project. RadioTEDU contributed the original university
 radio imaging use case and the optional demo corpus. Bundled starter music is by
