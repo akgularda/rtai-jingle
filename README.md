@@ -10,12 +10,6 @@
 </p>
 
 <p align="center">
-  <strong>Project owners:</strong>
-  <a href="https://github.com/akgularda">akgularda</a> and
-  <a href="https://github.com/radiotedu">RadioTEDU</a>
-</p>
-
-<p align="center">
   <a href="https://github.com/akgularda/rtai-jingle/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/akgularda/rtai-jingle"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4">
