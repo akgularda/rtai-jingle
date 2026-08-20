@@ -158,3 +158,36 @@ the application and repository manifest.
 
 Software source is released under the [MIT License](LICENSE). Model weights,
 FFmpeg, music, and Python dependencies retain their own licenses.
+
+## Technical architecture
+
+RTAI Jingle is a local desktop audio pipeline. The PySide6 application gathers
+the script, voice, pronunciation, and mix choices; QwenTTS renders narration on
+the workstation; and FFmpeg combines that narration with user-supplied music and
+effects. Intermediate and exported audio remain on the local filesystem unless
+the operator deliberately moves them elsewhere.
+
+```mermaid
+flowchart LR
+    User["Producer"] --> UI["PySide6 desktop UI\nsrc/rtai_jingle/app.py"]
+    UI --> Project["Project settings\ntext · voice · timing · levels"]
+    Project --> TTS["Local QwenTTS inference"]
+    TTS --> Voice["Narration waveform"]
+    Media["Music and effects"] --> Mixer["FFmpeg mix pipeline"]
+    Voice --> Mixer
+    Project --> Mixer
+    Mixer --> Preview["Local preview"]
+    Mixer --> Export["WAV / release audio"]
+```
+
+| Component | Responsibility | Important paths |
+| --- | --- | --- |
+| Desktop application | Input validation, project state, progress, preview and export | `src/rtai_jingle/app.py`, `src/rtai_jingle/` |
+| Speech generation | Local model loading and narration rendering | QwenTTS integration under `src/rtai_jingle/` |
+| Audio production | Timing, gain, fades, layering and final encoding | FFmpeg-facing modules and `tools/` |
+| Examples and evidence | Reproducible prompts, mixes, methods and sample workflows | `examples/`, `docs/`, `ACADEMIC_METHODS_AND_PROMPTS.md` |
+| Quality gates | Unit tests, packaging checks and release automation | `tests/`, `packaging/`, `.github/` |
+
+Model weights, generated speech, source music, and exported masters have
+separate licensing and consent requirements; the application does not turn those
+inputs into automatically redistributable assets.
